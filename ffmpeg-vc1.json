@@ -1,0 +1,46 @@
+{
+    "name": "ffmpeg-vc1",
+    "version": "1.0.0",
+    "description": "VC-1 and WMV 9 decoder",
+    "filters": [
+        "vc1dec"
+    ],
+    "help": "This filter decodes VC-1 and Windows Media Video 9 with the decoders of FFmpeg, all profiles, progressive or interlaced.",
+    "support": [
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/ffmpeg-vc1",
+    "filter_source": {
+        "vc1dec": "dec_vc1.c"
+    },
+    "Format": [
+        "VC-1",
+        "WMV9"
+    ],
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "licence-required",
+        "note": "VC-1 (SMPTE 421M, 2006) and WMV 9 have a patent pool, managed by Via LA; which patents are still in force has not been checked",
+        "checked": "2026-12-27"
+    }
+}
